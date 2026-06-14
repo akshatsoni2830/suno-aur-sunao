@@ -1,4 +1,4 @@
-# 🔊 Suno Aur Sunao (MultiAudio Router)
+# 🔊 Suno Aur Sunao
 
 A minimal, lightweight Windows desktop application that simultaneously routes system audio to multiple output devices.
 
@@ -6,7 +6,7 @@ A minimal, lightweight Windows desktop application that simultaneously routes sy
 
 ## ⬇️ Download
 
-Go to [**Releases**](https://github.com/akshatsoni2830/suno-aur-sunao/releases) and download **`MultiAudioRouter-Setup-v1.0.0.msi`**
+Go to [**Releases**](https://github.com/akshatsoni2830/suno-aur-sunao/releases) and download **`SunoAurSunao-Setup-v1.0.0.msi`**
 
 Double-click → Install → Done. No .NET, no drivers, no extra downloads needed.
 

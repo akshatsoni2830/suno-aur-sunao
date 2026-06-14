@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
-    <Package Name="MultiAudio Router"
+    <Package Name="Suno Aur Sunao"
              Manufacturer="Akshat Soni"
              Version="1.0.0.0"
              UpgradeCode="3F2504E0-4F89-11D3-9A0C-0305E82C3301"
@@ -11,7 +11,7 @@
 
         <!-- Install to Program Files\MultiAudio Router -->
         <StandardDirectory Id="ProgramFiles6432Folder">
-            <Directory Id="INSTALLFOLDER" Name="MultiAudio Router" />
+            <Directory Id="INSTALLFOLDER" Name="Suno Aur Sunao" />
         </StandardDirectory>
 
         <!-- Application files -->
@@ -27,7 +27,7 @@
         <StandardDirectory Id="DesktopFolder">
             <Component Id="DesktopShortcut" Guid="B2C3D4E5-F6A7-8901-BCDE-F12345678901">
                 <Shortcut Id="DesktopSC"
-                          Name="MultiAudio Router"
+                          Name="Suno Aur Sunao"
                           Description="Route audio to multiple devices simultaneously"
                           Target="[INSTALLFOLDER]MultiAudioRouter.exe"
                           WorkingDirectory="INSTALLFOLDER" />
@@ -42,10 +42,10 @@
 
         <!-- Start menu shortcut -->
         <StandardDirectory Id="ProgramMenuFolder">
-            <Directory Id="ProgramMenuSubfolder" Name="MultiAudio Router">
+            <Directory Id="ProgramMenuSubfolder" Name="Suno Aur Sunao">
                 <Component Id="StartMenuShortcut" Guid="C3D4E5F6-A7B8-9012-CDEF-123456789012">
                     <Shortcut Id="StartMenuSC"
-                              Name="MultiAudio Router"
+                              Name="Suno Aur Sunao"
                               Description="Route audio to multiple devices simultaneously"
                               Target="[INSTALLFOLDER]MultiAudioRouter.exe"
                               WorkingDirectory="INSTALLFOLDER" />
