@@ -28,7 +28,7 @@ Double-click → Install → Done. No .NET, no drivers, no extra downloads neede
 
 ## 🚀 How to Use
 
-1. Launch **MultiAudio Router** from your desktop or Start Menu
+1. Launch **suno-aur-sunao** from your desktop or Start Menu
 2. Your default audio device already plays audio — it's shown in the list
 3. Check the boxes next to the **additional** devices you want audio on
 4. Click **▶ Play**
