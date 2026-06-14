@@ -1,0 +1,23 @@
+## .NET
+bin/
+obj/
+publish/
+publish-msi/
+publish-lean/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+
+## Build artifacts
+Installer/bin/
+Installer/obj/
+
+## OS files
+Thumbs.db
+.DS_Store
+
+## IDE
+*.swp
+*.swo

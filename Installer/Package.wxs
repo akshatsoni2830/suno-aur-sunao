@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+    <Package Name="MultiAudio Router"
+             Manufacturer="Akshat Soni"
+             Version="1.0.0.0"
+             UpgradeCode="3F2504E0-4F89-11D3-9A0C-0305E82C3301"
+             Scope="perMachine">
+
+        <MajorUpgrade DowngradeErrorMessage="A newer version of MultiAudio Router is already installed." />
+        <MediaTemplate EmbedCab="yes" />
+
+        <!-- Install to Program Files\MultiAudio Router -->
+        <StandardDirectory Id="ProgramFiles6432Folder">
+            <Directory Id="INSTALLFOLDER" Name="MultiAudio Router" />
+        </StandardDirectory>
+
+        <!-- Application files -->
+        <ComponentGroup Id="ProductComponents" Directory="INSTALLFOLDER">
+            <Component Id="MainExe" Guid="A1B2C3D4-E5F6-7890-ABCD-EF1234567890">
+                <File Id="MultiAudioRouterExe"
+                      Source="Z:\publish-msi\MultiAudioRouter.exe"
+                      KeyPath="yes" />
+            </Component>
+        </ComponentGroup>
+
+        <!-- Desktop shortcut -->
+        <StandardDirectory Id="DesktopFolder">
+            <Component Id="DesktopShortcut" Guid="B2C3D4E5-F6A7-8901-BCDE-F12345678901">
+                <Shortcut Id="DesktopSC"
+                          Name="MultiAudio Router"
+                          Description="Route audio to multiple devices simultaneously"
+                          Target="[INSTALLFOLDER]MultiAudioRouter.exe"
+                          WorkingDirectory="INSTALLFOLDER" />
+                <RegistryValue Root="HKCU"
+                               Key="Software\MultiAudioRouter"
+                               Name="DesktopShortcut"
+                               Type="integer"
+                               Value="1"
+                               KeyPath="yes" />
+            </Component>
+        </StandardDirectory>
+
+        <!-- Start menu shortcut -->
+        <StandardDirectory Id="ProgramMenuFolder">
+            <Directory Id="ProgramMenuSubfolder" Name="MultiAudio Router">
+                <Component Id="StartMenuShortcut" Guid="C3D4E5F6-A7B8-9012-CDEF-123456789012">
+                    <Shortcut Id="StartMenuSC"
+                              Name="MultiAudio Router"
+                              Description="Route audio to multiple devices simultaneously"
+                              Target="[INSTALLFOLDER]MultiAudioRouter.exe"
+                              WorkingDirectory="INSTALLFOLDER" />
+                    <RemoveFolder Id="RemoveProgramMenuSubfolder" On="uninstall" />
+                    <RegistryValue Root="HKCU"
+                                   Key="Software\MultiAudioRouter"
+                                   Name="StartMenuShortcut"
+                                   Type="integer"
+                                   Value="1"
+                                   KeyPath="yes" />
+                </Component>
+            </Directory>
+        </StandardDirectory>
+
+        <!-- Feature definition -->
+        <Feature Id="ProductFeature" Title="MultiAudio Router" Level="1">
+            <ComponentGroupRef Id="ProductComponents" />
+            <ComponentRef Id="DesktopShortcut" />
+            <ComponentRef Id="StartMenuShortcut" />
+        </Feature>
+
+    </Package>
+</Wix>
